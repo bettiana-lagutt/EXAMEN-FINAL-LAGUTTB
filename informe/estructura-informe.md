@@ -1,6 +1,7 @@
 # Estructura del informe
 
 Informe de **1 a 2 páginas** con estas secciones:
+
 **Prompt utilizado** Rol: Experto en costos y punto de equilibrio e investigación.
 Contexto: Chipería Tierra Colorada es un emprendimiento de Posadas, Misiones, que elabora chipa artesanal. Hoy vende en el local y por encargo, y quiere lanzar una línea de chipa congelada lista para hornear, en bolsa de 1 kg, para vender por canales digitales en Misiones y Corrientes y evaluar su venta a Paraguay.
 La gerencia pidió un dossier de lanzamiento (informe y presentación) para decidir si avanza. La planta
@@ -41,6 +42,7 @@ Tecnicatura: Administración de empresas y gestion organizacional.
 Nombre: Lagutt Bettiana
 Titulo: a partir de la sintesis.
 Salida: Archivo Informe .docx.
+
 
 1. **Resumen ejecutivo** El proyecto de expansión de Chipería Tierra Colorada para comercializar bolsas de chipa congelada de 1 kg a USD 9 presenta una sólida rentabilidad y bajo riesgo operativo. Con un costo variable de USD 5 por bolsa, el margen de contribución es del 44,4 % (USD 4/bolsa). El punto de equilibrio regular se alcanza con 400 bolsas/mes (20 % de la capacidad), elevándose a 500 bolsas/mes durante el lanzamiento por el marketing digital (USD 400/mes). Con ventas proyectadas de 900 bolsas/mes (45 % de capacidad), la línea generará una utilidad neta de USD 1.600/mes en el trimestre inicial y USD 2.000/mes a partir del mes 4, confirmando su factibilidad.
 2. **Contexto investigado** El mercado de congelados listos para hornear en la región del NEA (Misiones y Corrientes) muestra una demanda creciente sustentada en la practicidad del consumo hogareño. Relevamientos de precios en canales e-commerce de Argentina registran valores para la bolsa de 1 kg de chipá congelado entre USD 10 y USD 18 (marcas regionales y nacionales como Frizata, Ay Chipá o Qué Chipá). En este escenario, la oferta de USD 9 por bolsa de 1 kg posiciona a Chipería Tierra Colorada con una ventaja competitiva clave para captar volumen digital en el NEA.
