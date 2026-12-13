@@ -2,7 +2,7 @@
 
 Informe de **1 a 2 páginas** con estas secciones:
 
-[[Link Notebook](https://notebook.google.com/notebook/0b7281e2-f28b-4c9e-b5da-914c63f0665f)]
+[[Link Informe](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fbettiana-lagutt%2FEXAMEN-FINAL-LAGUTTB%2Frefs%2Fheads%2Fmain%2F01-investigacion%2FInforme_Rentabilidad_Chiperia_Tierra_Colorada.docx&wdOrigin=BROWSELINK)]
 
 
 **Prompt utilizado** Rol: Experto en costos y punto de equilibrio e investigación.
