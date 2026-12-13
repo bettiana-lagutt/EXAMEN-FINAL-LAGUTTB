@@ -1,6 +1,7 @@
 # Fuentes de investigación (Perplexity)
 
 **Enlace compartido del hilo de Perplexity:**
+[[Link](https://www.perplexity.ai/session/7e28854a-74cc-4373-9a5a-5ba17659c69b)]
 
 ---
 
