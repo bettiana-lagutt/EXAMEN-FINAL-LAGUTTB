@@ -1,7 +1,10 @@
 # Estructura del informe
 
 Informe de **1 a 2 páginas** con estas secciones:
+
 [[Link Notebook](https://notebook.google.com/notebook/0b7281e2-f28b-4c9e-b5da-914c63f0665f)]
+
+
 **Prompt utilizado** Rol: Experto en costos y punto de equilibrio e investigación.
 Contexto: Chipería Tierra Colorada es un emprendimiento de Posadas, Misiones, que elabora chipa artesanal. Hoy vende en el local y por encargo, y quiere lanzar una línea de chipa congelada lista para hornear, en bolsa de 1 kg, para vender por canales digitales en Misiones y Corrientes y evaluar su venta a Paraguay.
 La gerencia pidió un dossier de lanzamiento (informe y presentación) para decidir si avanza. La planta
