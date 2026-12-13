@@ -5,7 +5,7 @@
 ---
 
 ## Búsqueda 1
-- **Pregunta que hice:**Rol: Experto en costos y punto de equilibrio e investigación.
+- **Pregunta que hice:** Rol: Experto en costos y punto de equilibrio e investigación.
 Contexto: Chipería Tierra Colorada es un emprendimiento de Posadas, Misiones, que elabora chipa artesanal. Hoy vende en el local y por encargo, y quiere lanzar una línea de chipa congelada lista para hornear, en bolsa de 1 kg, para vender por canales digitales en Misiones y Corrientes y evaluar su venta a Paraguay.
 La gerencia pidió un dossier de lanzamiento (informe y presentación) para decidir si avanza. La planta
 Producto: bolsa de chipa congelada lista para hornear, de 1 kg
@@ -81,7 +81,7 @@ Conclusión para la gerencia
 La línea es viable. Necesita vender 500 bolsas por mes, el 25% de la capacidad, para cubrir sus costos y el marketing de lanzamiento. El volumen esperado de 900 bolsas supera ese piso en un 80%. Para sostener ese resultado hay que validar los costos no incluidos y confirmar la demanda con pedidos reales en Misiones y Corrientes. Paraguay puede esperar hasta que el volumen local esté consolidado.
 
 ## Búsqueda 2
-- **Pregunta que hice:**Rol: Experto en costos y punto de equilibrio e investigación.
+- **Pregunta que hice:** Rol: Experto en costos y punto de equilibrio e investigación.
 Contexto: Chipería Tierra Colorada es un emprendimiento de Posadas, Misiones, que elabora chipa artesanal. Hoy vende en el local y por encargo, y quiere lanzar una línea de chipa congelada lista para hornear, en bolsa de 1 kg, para vender por canales digitales en Misiones y Corrientes y evaluar su venta a Paraguay.
 La gerencia pidió un dossier de lanzamiento (informe y presentación) para decidir si avanza. La planta
 Producto: bolsa de chipa congelada lista para hornear, de 1 kg
@@ -115,7 +115,7 @@ Tarea: a partir del contexto y el requerimiento proponer.
 Salida: Tabla con datos.
 
 
-- **Dato obtenido:**Respuesta corta
+- **Dato obtenido:** Respuesta corta
 El margen de contribución es USD 4 por bolsa (44,4%) y el punto de equilibrio es de 400 bolsas por mes (USD 3.600). Con el marketing de lanzamiento, el equilibrio de los primeros 3 meses sube a 500 bolsas por mes. Estos cálculos usan solo los datos que usted entregó, sin fuentes externas.
 
 Margen de contribución
