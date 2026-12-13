@@ -1,6 +1,8 @@
 # Presentación en Gamma
 
 - **Enlace público de Gamma:**
+  
+[[Mi Presentacion](https://gamma.app/docs/Chiperia-Tierra-Colorada-la-nueva-linea-si-es-rentable-09npeh53f8u0pwb)]
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (módulo, nombre, tecnicatura)
